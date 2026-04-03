@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "393258923047",
+    "project_id": "createmessage2026-7e6a4",
+    "storage_bucket": "createmessage2026-7e6a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393258923047:android:c648751e443a432d808a02",
+        "android_client_info": {
+          "package_name": "com.example.firebase_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDS09qjwV9vOs-Xpea-u-PJhVXkrVNd3ew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
